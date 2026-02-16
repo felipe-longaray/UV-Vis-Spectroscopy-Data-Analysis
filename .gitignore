@@ -1,0 +1,15 @@
+# Python Checkpoints
+__pycache__/
+*.py[cod]
+
+# Data files
+data/
+output/
+*.csv
+*.tiff
+*.png
+
+# Virtual Envs
+venv/
+env/
+.env
