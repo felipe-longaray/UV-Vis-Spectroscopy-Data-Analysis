@@ -25,10 +25,16 @@ Unlike static plotting scripts, this tool is dynamic: it automatically detects t
    python plot_uv_vis_auto.py
 3. The processed TIFF figure will be generated in the /output directory, complete with a dynamically generated legend.
 
-Visual Output
+## Visual Output
 The tool produces high-resolution (1200 DPI) TIFF images where:
 - Curves are colored via a perceptual gradient map.
 - Legends are automatically populated with sample names and calculated peak positions.
 - Axes are scaled and labeled according to academic standards.
 
-**Author**
+## Author
+**Felipe Longaray Kadel**
+*Materials Engineering Undergraduate - UFRGS*
+* felipe.longaray@ufrgs.br
+
+
+
